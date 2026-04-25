@@ -1,0 +1,23 @@
+{
+  "name": "product-sourcing-management",
+  "version": "1.0.0",
+  "description": "Product Sourcing Management System",
+  "main": "index.js",
+  "scripts": {
+    "predev": "node -e \"require('kill-port')(4444).catch(()=>{})\"",
+    "dev": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "preview": "npm run preview --prefix client"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "kill-port": "^2.0.1"
+  }
+}
+

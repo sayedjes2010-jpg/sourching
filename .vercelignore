@@ -1,0 +1,6 @@
+server/
+database/
+.env
+client/.env
+*.md
+price/
